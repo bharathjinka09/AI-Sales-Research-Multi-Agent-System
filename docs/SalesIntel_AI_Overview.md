@@ -68,4 +68,4 @@ Without Treg, we might need separate accounts, API keys and integrations for web
 With Treg, we can access these services through one API key.
 
 
-![alt text](image.png)
+![alt text](image-2.png)

@@ -1,5 +1,9 @@
 # AI Sales Research Multi-Agent System
 
+SalesIntel AI is an AI-powered Sales Research Multi-Agent System that automatically researches companies and generates detailed sales intelligence reports.
+
+**Example:** A salesperson wants to approach Stripe. Instead of manually searching the internet, they enter `Stripe` into the application. The system collects company information, products, key people and potential sales opportunities.
+
 ## 1. Install
 Open a terminal in this folder.
 
