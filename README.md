@@ -1,4 +1,4 @@
-# SalesIntel AI
+# AI Sales Research Multi-Agent System
 
 ## 1. Install
 Open a terminal in this folder.
