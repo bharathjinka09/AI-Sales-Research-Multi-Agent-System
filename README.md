@@ -4,6 +4,10 @@ SalesIntel AI is an AI-powered Sales Research Multi-Agent System that automatica
 
 **Example:** A salesperson wants to approach Stripe. Instead of manually searching the internet, they enter `Stripe` into the application. The system collects company information, products, key people and potential sales opportunities.
 
+# Architecture Diagram
+
+![alt text](docs/image-1.png)
+
 ## 1. Install
 Open a terminal in this folder.
 
@@ -38,7 +42,7 @@ Set TREG_COMPANY_TOOL to the confirmed ID and adjust the small request dictionar
 6. Switch demo off and show the live result plus call log.
 
 ## Limitations
-The supervisor is deterministic rather than LLM-driven, to make routing predictable. The website selection is evidence-assisted, not a guarantee of company identity. Citation validation checks identifiers, not factual entailment; users should review evidence. Source URLs from search are in the evidence payload; company/people providers may not supply URLs. Contact field filtering is best effort. The app does not send sales messages. No automatic retry after timeout. Demo is not evidence about the named company.
+The supervisor is deterministic rather than LLM-driven, to make routing predictable. The website selection is evidence-assisted, not a guarantee of company identity. Citation validation checks identifiers, not factual entailment; users should review evidence. Source URLs from search are in the evidence payload; company/people providers may not supply URLs. Contact field filtering is best effort. The app does not send sales messages. No automatic retry after timeout.
 
 Official docs: https://treg.to/llms.txt · https://treg.to/integrate.md · https://treg.to/skill.md
 
